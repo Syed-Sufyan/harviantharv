@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="icon" href="images/assets/logo1.png">
+  <title>Harviantharv</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/swiper/swiper-bundle.min.css"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+  /* navbar */
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,500;1,400&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+
+    font-family: 'Roboto', sans-serif;
+  }
+
+  li {
+    list-style: none;
+
+  }
+  .header {
+    border-bottom: 1px solid #E2E8F0;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: #101010;
+  }
+
+  .nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+
+  .nav-link {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: #475569;
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  .nav-link:hover {
+    color: #482ff7;
+  }
+
+  .nav-logo {
+    font-size: 30px;
+    font-weight: 500;
+    color: #482ff7;
+  }
+
+  /* mq */
+  @media only screen and (max-width: 768px) {
+    .nav-menu {
+      position: fixed;
+      left: -100%;
+      top: 5rem;
+      flex-direction: column;
+      background-color: #fff;
+      width: 100%;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow:
+        0 10px 27px rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-menu.active {
+      left: 0;
+    }
+
+    .nav-item {
+      margin: 2.5rem 0;
+    }
+
+    .hamburger {
+      display: block;
+      cursor: pointer;
+    }
+
+  }
+
+  .hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .hamburger.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+
+
+
+
+
+
+
+
+  
+</style>
+
+<body style="font-family:'Times New Roman', Times, serif">
+  <section id="topbar">
+    
+  </section>
+  <!-- navbar -->
+  <section id="mynav">
+ 
+  </section>
+  <!-- CAROSEL -->
+  <section style="margin-top: -31px;">
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/assets/asset 23.jpeg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h1>HARVIANTHARV - Rainwater Harvesting Website</h1>
+            <p></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/assets/asset 22.jpeg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h1>Sustainable Buildings Save Billons - An Alternative Water Strategy for Sydney</h1>
+            
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/assets/asset 21.jpeg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h1>Rainwater is a Gift, Preserve it</h1>
+            
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+  <!-- body -->
+  <section class=" container1"></section>
+  <div class="container  section-1">
+    <h2 class="heading1">ABOUT RAINWATER HARVETING</h2>
+    <div class="row p-4 " >
+      <div class="col-3 "style="height:auto ;">
+        <img src="images/assets/iws-logo2.jpg" style="height: 100px; width: 100%; object-fit: contain;" alt="">
+      </div>
+      <div class="col-9">
+        <p class="p-1">Rainwater Harvesting is a membership category of Irrigation Australia and is designed for members
+          engaged in rainwater harvesting activities including the supply of products and advice and includes the
+          previous members of the Rainwater Harvesting Association of Australia.</p>
+      </div>
+      <div class="p-4">
+        <p class="p-2">Rainwater Harvesting is rainwater captured from a roof into a container. Rainwater Harvesting has
+          a triple benefit in urban areas. Rainwater harvesting reduces the costs of water infrastructure across the
+          urban system. Rainwater harvesting with water efficient appliances reduces household expenditure on water.
+          Rainwater harvesting reduces stormwater management costs. Rainwater Harvesting is the third largest source of
+          water in Australia, after surface water (dams) and groundwater.</p>
+        <p class="p-2">Rainwater Harvesting provides an independent estimate of 274 billion litres annually. According
+          to the ABS one in four, or 26% of Australian houses have a rainwater tank. The ABS estimate rainwater provides
+          177 billion litres, or 9% of residential water in Australia worth $540 million. Outside of urban areas
+          rainwater provides 63% of residential water or 109 billion litres. Rainwater harvesting is the first and most
+          efficient element of an integrated water management system. Because rainwater falls on roofs it is a local
+          supply that can be collected where it is needed. Because rainwater Is usually high quality it can meet
+          significant local water demand until it runs out. Capturing rainwater reduces the negative impacts of urban
+          water on natural catchments.</p>
+        <p class="p-2">Coombes and Smit estimated savings from rainwater harvesting and water efficient appliances in
+          2016 in Sydney alone of 90 billion litres annually, equivalent to the entire capacity of the Sydney $1.8B
+          desalination plant. Rainwater Harvesting is the most accessible source of water in Australia. All urban areas
+          continue to enjoy rainfall even in a drought, however, rainwater harvesting continues to provide water long
+          after natural catchments become too dry for stream runoff. Desalinated water is not dependent on natural
+          rainfall but it does rely on an electricity network, water distribution system and high levels of public
+          expenditure.</p>
+      </div>
+
+
+
+    </div>
+    <button class="btn btn-outline btn-primary" style="color:white"> <a href="https://www.watercache.com/education/rainwater-harvesting-101" style="color:white"> Visit Innovative Water Solutins</a></button>
+  </div>
+
+  </section>
+  <!-- body2 -->
+  <section class="body2 p-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card m-2">
+            <div class="cardbody p-4">
+              <h4>What Is Rainwater Harvesting</h4>
+              <h6 class="h-6 mt-2">
+                Planning SA are removing the compulsory requirement for rainwater tanks to be a part of new homes
+              </h6>
+              <button class="btn btn-outline btn-primary" style="color:white"> <a href="read1.html" style="color:white"> Read Here</a></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card m-2">
+            <div class="cardbody p-4">
+              <h4>Sustainable Buildings Save Billons</h4>
+              <h6 class="h-6 mt-2">
+                An Alternative Water Strategy for Sydney
+              </h6>
+              <button class="btn btn-outline btn-primary" style="color:white"> <a href="read2.html" style="color:white"> Read Here</a></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card m-2">
+            <div class="cardbody p-4">
+              <h4>Care and Maintenance for your Rainwater Tank</h4>
+              <h6 class="h-6 mt-2">
+                One of the benefits of a rainwater tank is that it requires little maintenance.
+              </h6>
+              <button class="btn btn-outline btn-primary" style="color:white"> <a href="read3.html" style="color:white"> Read Here</a></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card m-2">
+            <div class="cardbody p-4">
+              <h4>Media Release May 21</h4>
+              <h6 class="h-6 mt-2">
+                Rainwater Tanks and Mosquitoes, are we missing something?
+              </h6>
+              <button class="btn btn-outline btn-primary" style="color:white"> <a href="read4.html" style="color:white"> Read Here</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-outline btn-light" style="margin-left: 550px; width: 100px; border: none;"> <a href="category.html" style="color:blue"> Read Here</a></button>
+  </section>
+  <!-- body-3     -->
+  <section class="body3-img">
+    <div class="container p-5">
+      <h3 class="mt-5 text-light">Rainwater Harvesting Training</h3>
+      <div class="p-3 body-3">
+        <p class="text-light"> Irrigation Australia as a registered training organisation (RTO) runs a number of nationally
+          accredited training across Australia including Certificate III in Irrigation. Irrigation Australia will be
+          running a number of Rainwater Harvesting training, workshops and events in the next period</p>
+      </div>
+    <a href="training.html">  <button class="btn btn-outline btn-primary mt-4">Upcoming Training by Harviantharv</button></a>
+    </div>
+  </section>
+
+  <!-- body4 -->
+  <section class="body4 body4-img">
+    <div class="container p-5">
+      <div>
+        <h2>Harviant Membership - Rainwater Harvesting Category
+        </h2>
+
+      
+      
+        <h4 class="h4">Support Sustainable Water Use in Australia</h4>
+        <p class="p1 mt-4">
+          Join Irrigation Australia and support Rainwater Harvesting in Australia.
+        </p>
+        
+
+        <h4 class="h4">Support 5.1 Million Rainwater Tank Owners</h4>
+        <p class="p1 mt-4">
+          Our goal is to see all suitable houses and rural blocks with a rainwater tank installed
+
+        </p>
+        
+
+
+        <h4 class="h4">Maintain Standards & Guidelines</h4>
+        <p class="p1 mt-4">
+          Ensure that every rainwater tank supplied & installed meets minimum industry standards.
+          Become a Member
+        </p>
+      </div>
+      <button class="btn btn-outline btn-primary" style="color:white"> <a href="registration.html" style="color:white">Become a Member</a></button>
+    </div>
+  </section>
+  <!-- body5 -->
+  <section>
+    <div class="container p-5" style="text-align:center">
+      <h3>OUR RAINWATER HARVETING MEMBERS</h3>
+    </div>
+<div class="container p-5">
+
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="images/assets/asset 4.png" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 5.png" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 6.png" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 7.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 8.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 9.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 10.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 11.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 12.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 13.jpeg" alt=""></div>
+      <div class="swiper-slide"><img src="images/assets/asset 14.png" alt=""></div>
+    </div>
+    <!-- <div class="swiper-pagination"></div> -->
+  </div>
+
+    </div>
+  </section>
+  <!-- vedio -->
+  <section>
+    <div class="p-4" style="text-align:center; background-color:#42bce2;"> 
+      <h3>OUR RAINWATER HARVETING VEDIO</h3>
+    </div>
+    <div class="container">
+      
+      <div class="row mt-5 mb-5">
+        <div class="col-md-4">
+          <div class="card card1 ">
+            <div class="cardbody p-4">
+              <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AnDcjSp89GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card1">
+            <div class="cardbody p-4">
+              <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AnDcjSp89GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card1">
+            <div class="cardbody p-4">
+              <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AnDcjSp89GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card card1">
+            <div class="cardbody p-4">
+              <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AnDcjSp89GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card card1">
+            <div class="cardbody p-4">
+              <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AnDcjSp89GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card card1">
+            <div class="cardbody p-4">
+              <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AnDcjSp89GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="btn btn-outline btn-primary mb-4 mx-5" style="color:white; width: 100px;"> <a href="vedios.html" style="color:white">More</a></button>
+    </div>
+
+  </section>
+
+
+
+  <!-- footer -->
+  <section id="myfoot">
+  
+  </section>
+</body>
+
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/topbar.js"></script>
+
+<script>
+
+  const hamburger = document.querySelector(".hamburger");
+  const navMenu = document.querySelector(".nav-menu");
+
+  hamburger.addEventListener("click", mobileMenu);
+
+  function mobileMenu() {
+    hamburger.classList.toggle("active");
+    navMenu.classList.toggle("active");
+  }
+</script>
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+<!-- Initialize Swiper -->
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 5,
+    spaceBetween: 30,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    autoplay: {
+    delay: 5000,
+  },
+  });
+</script>
+<script src="js/header.js"></script>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harviantharv</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="icon" href="images/assets/logo1.png">
+</head>
+<style>
+ /* navbar */
+
+
+
+
+
+
+
+
+
+
+
+</style>
+<body style="font-family:'Times New Roman', Times, serif">
+    <section id="topbar">
+    
+    </section>
+    <!-- navbar -->
+    <section id="mynav">
+   
+    </section>
+
+    
+        <section class="container-fluid">
+            <div>
+                <div class="row">
+                <div class="col-md-4 p-4" style="margin-top: 90px">
+                    <h3>RAINWATER TANKS AT RISK OF BEING LOST</h3>
+                    <p style="font-weight:bold">Without rainwater tanks being an integral part of every new home, South Australian residents can expect to see their stormwater systems overwhelmed, increased local flooding,</p>
+                    <img src="images/assets/pexels-quang-nguyen-vinh-2131784.jpg" height="300px" width="400px" alt="">
+                    <h2>WHAT IS WATER NEUTRALITY?</h2>
+                    <p class="fm-tx">A water neutral development will not add to the overall water demand of an area and will have a net zero impact on the mains water supply.s</p>
+                    <p class="fm-tx">Offsetting for a particular project should link to the same water resource.</p>
+                    <img src="images/assets/baner.jpg" height="300px" width="400px" alt="">
+                    <p class="fm-tx">Water neutrality can be applied to both existing and new buildings across a range of scales from individual homes through to developments or regions.</p>
+                </div>
+          
+            <!-- form -->
+    
+            <div class="col-8 p-5">
+        <center>  <h1>REGISTER</h1> </center> 
+        <form>   
+        <hr>  
+        <label> Firstname </label>   
+      <input type="text" name="firstname" placeholder= "Firstname" size="15" required />     
+      <label> Lastname: </label>    
+      <input type="text" name="lastname" placeholder="Lastname" size="15"required />   
+      <div>  
+      <label>   
+      Category :  
+      </label>   
+        
+      <select>  
+      <option value="Course"></option>  
+      <option value="Direct Pumped">Direct Pumped</option>  
+      <option value="Indirect Pumped">Indirect Pumped</option>  
+      <option value="Indirect Gravity">Indirect Gravity</option>   
+      </select>  
+      </div>  
+      <div>  
+      <label>   
+      Gender :  
+      </label><br>  
+      <input type="radio" value="Male" name="gender" checked > Male   
+      <input type="radio" value="Female" name="gender"> Female   
+      <input type="radio" value="Other" name="gender"> Other  
+        
+      </div>  
+      <label>   
+      Phone :  
+      </label>  
+      <input type="text" name="country code" placeholder="phone number"  value="+92" size="10"/>   
+      
+      Current Address :  
+      <textarea cols="80" rows="5" placeholder="Current Address" value="address" required>  
+      </textarea>  
+       <label for="email"><b>Email</b></label>  
+       <input type="text" placeholder="Enter Email" name="email" required>  
+        
+          <label for="psw"><b>Password</b></label>  
+          <input type="password" placeholder="Enter Password" name="psw" required>  
+        
+          <label for="psw-repeat"><b>Re-type Password</b></label>  
+          <input type="password" placeholder="Retype Password" name="psw-repeat" required>  
+          <button type="submit" class="registerbtn btn">Register</button>
+        </div>  
+        </div>
+        
+    </div>
+        
+        </section>  
+      </form>   
+       <!-- footer -->
+  <section id="myfoot">
+  
+</section>
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+<script src="js/topbar.js"></script>
+<script src="js/header.js"></script>
+<script src="js/footer.js"></script>
+
+<script>
+const hamburger = document.querySelector(".hamburger");
+const navMenu = document.querySelector(".nav-menu");
+
+hamburger.addEventListener("click", mobileMenu);
+
+function mobileMenu() {
+    hamburger.classList.toggle("active");
+    navMenu.classList.toggle("active");
+}
+</script>
+  
